@@ -88,7 +88,7 @@ export default function AboutSection() {
               variants={itemVariants}
               className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-6"
             >
-              Echooling LMS Platform
+              Eschooling LMS Platform
             </motion.h2>
 
             <motion.p

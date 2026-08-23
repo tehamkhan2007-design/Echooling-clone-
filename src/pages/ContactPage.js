@@ -71,7 +71,7 @@ export default function ContactPage() {
                   <span className="text-xs uppercase tracking-wider text-blue-200 font-bold block mb-1">
                     Email
                   </span>
-                  <p className="text-lg font-semibold">info@echooling.com</p>
+                  <p className="text-lg font-semibold">info@eschooling.com</p>
                 </div>
                 <div>
                   <span className="text-xs uppercase tracking-wider text-blue-200 font-bold block mb-1">

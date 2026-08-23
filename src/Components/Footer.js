@@ -20,7 +20,7 @@ export default function Footer() {
                 <span className="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center font-extrabold text-xl shadow-lg">
                   E
                 </span>
-                Echooling
+                Eschooling
               </span>
             </Link>
 
@@ -48,7 +48,7 @@ export default function Footer() {
                 <span className="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-blue-400 text-xs">
                   ✉️
                 </span>
-                info@echooling.com
+                info@eschooling.com
               </a>
             </div>
           </div>
