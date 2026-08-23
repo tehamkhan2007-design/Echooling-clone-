@@ -49,7 +49,7 @@ export default function Navbar() {
             </a>
             <a href="mailto:info@echooling.com" className="flex items-center gap-1.5 hover:text-blue-100 transition">
               <span>✉</span>
-              <span>info@echooling.com</span>
+              <span>info@eschooling.com</span>
             </a>
           </div>
           <div className="flex items-center gap-5">
@@ -76,7 +76,7 @@ export default function Navbar() {
             E
           </motion.div>
           <span className="text-2xl font-black tracking-tight text-gray-900 group-hover:text-blue-600 transition duration-200">
-            Echooling
+            Eschooling
           </span>
         </Link>
 
